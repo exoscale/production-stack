@@ -186,7 +186,7 @@ jobs:
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v4.4.1
         with:
-          version: v0.38.2
+          version: v0.39.1
 
       # Login to GitHub Container Registry (GHCR)
       - name: Login to GHCR
