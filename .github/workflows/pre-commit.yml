@@ -27,15 +27,15 @@ jobs:
     steps:
     - uses: actions/checkout@v7.0.1
     - if: ${{ matrix.hook == 'helmlint' }}
-      uses: azure/setup-helm@v5.0.1
+      uses: azure/setup-helm@v5.1.0
       with:
-        version: v4.3.1
+        version: v4.3.2
     - run: echo "::add-matcher::.github/workflows/matchers/actionlint.json"
     - uses: pre-commit/action@v3.0.1
       with:
         extra_args: --all-files -v --hook-stage manual ${{ matrix.hook }}
     - name: Check if values schema is up-to-date
-      uses: losisin/helm-values-schema-json-action@v3.2.0
+      uses: losisin/helm-values-schema-json-action@v3.2.1
       with:
         working-directory: helm
         fail-on-diff: true
