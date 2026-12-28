@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
-        - 'astral-sh/setup-uv@v10.3.3'
+        - 'astral-sh/setup-uv@v10.4.0'
     '.github/workflows/functionality-helm-chart.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
@@ -26,8 +26,8 @@ workflows:
     '.github/workflows/pre-commit.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-python@v7.1.0'
-        - 'azure/setup-helm@v5.0.1'
-        - 'losisin/helm-values-schema-json-action@v3.2.0'
+        - 'azure/setup-helm@v5.1.0'
+        - 'losisin/helm-values-schema-json-action@v3.2.1'
         - 'pre-commit/action@v3.0.1'
     '.github/workflows/router-docker-release.yml':
         - 'actions/checkout@v7.0.1'
@@ -37,7 +37,7 @@ workflows:
     '.github/workflows/router-e2e-test.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
-        - 'astral-sh/setup-uv@v10.3.3'
+        - 'astral-sh/setup-uv@v10.4.0'
     '.github/workflows/runner-cleanup.yml': []
     '.github/workflows/scheduled-release.yml':
         - 'actions/checkout@v7.0.1'
@@ -66,14 +66,14 @@ dependencies:
         commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
         owner_id: 44036562
         repo_id: 192625955
-    'astral-sh/setup-uv@v10.3.3':
-        ref: 'v10.3.3'
-        commit: 'sha1-68559e99cc807c1eb7e9238fd43a15bba460eec2'
+    'astral-sh/setup-uv@v10.4.0':
+        ref: 'v10.4.0'
+        commit: 'sha1-1db35dd8eee11c5894872e0b383ae6c406cf738d'
         owner_id: 115962839
         repo_id: 846733598
-    'azure/setup-helm@v5.0.1':
-        ref: 'v5.0.1'
-        commit: 'sha1-9bc31f4ebc9c6b171d7bfbaa5d006ae7abdb4310'
+    'azure/setup-helm@v5.1.0':
+        ref: 'v5.1.0'
+        commit: 'sha1-2f5e7bc67f1f9972ab16657bb795f36d8f04de0e'
         owner_id: 6844498
         repo_id: 210310251
     'docker/build-push-action@v7.4.0':
@@ -96,9 +96,9 @@ dependencies:
         commit: 'sha1-92c6b97fa9f664492a2592e0d1d80bc6bf378957'
         owner_id: 15859888
         repo_id: 223775198
-    'losisin/helm-values-schema-json-action@v3.2.0':
-        ref: 'v3.2.0'
-        commit: 'sha1-9ed68d9d464a5e6f7f5fc1f3dc071828cf7d13a2'
+    'losisin/helm-values-schema-json-action@v3.2.1':
+        ref: 'v3.2.1'
+        commit: 'sha1-3bbbe5960e765b4e45205e6b3af45daeaec7d7f5'
         owner_id: 2626216
         repo_id: 713845964
     'pre-commit/action@v3.0.1':
